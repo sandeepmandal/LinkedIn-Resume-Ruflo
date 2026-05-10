@@ -44,7 +44,7 @@ export async function generateCoverLetter(jobTitle: string, company: string, job
 
   return gemini(
     `You are an expert cover letter writer for SAP consulting professionals. Write compelling, personalized cover letters that connect the candidate's specific experience to the role's requirements. Be confident, specific, and professional. Avoid generic phrases.`,
-    `Write a cover letter for ${USER_PROFILE.name} applying to the role below.
+    `Write a cover letter for ${SANDEEP_PROFILE.name} applying to the role below.
 
 TARGET ROLE:
 Title: ${jobTitle}
@@ -69,7 +69,7 @@ Format as a proper business letter. Do not use placeholders.`,
 export async function generateCV(targetRole?: string): Promise<string> {
   return gemini(
     `You are an expert CV writer for SAP consulting professionals. Create comprehensive, achievement-focused CVs that emphasize technical depth, project impact, and consulting expertise.`,
-    `Create a comprehensive CV for ${USER_PROFILE.name}${targetRole ? ` targeting ${targetRole} roles` : ''}.
+    `Create a comprehensive CV for ${SANDEEP_PROFILE.name}${targetRole ? ` targeting ${targetRole} roles` : ''}.
 
 BASE RESUME DATA:
 ${loadBaseResume()}
