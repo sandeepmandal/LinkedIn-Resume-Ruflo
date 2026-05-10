@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+
+# Environment — API keys, never commit
+.env
+
+# ── Personal data (gitignored) ─────────────────────────────────────────────
+# Copy from examples/ and fill in your own details
+data/profile.json
+data/accounts.json
+data/resume.md
+
+# Legacy name (superseded by data/resume.md)
+data/base-resume.md
+
+# Auto-generated / session data
+data/resumes/
+data/generated/
+data/portal-answers.json
+data/job_search_state.json
+data/linkedin_optimization.md
+
+# Database — application history
+data/*.db
+data/*.db-shm
+data/*.db-wal
+
+# TypeScript config file (replaced by data/profile.json)
+src/config/user-profile.ts
+
+# Personal one-off scripts (superseded by src/apply/pipeline.ts)
+scripts/generate-resume.ts
+scripts/generate-resume-rendercv.ts
+scripts/optimize-profile.ts
+
+# Build output
+dist/
+*.js.map
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*

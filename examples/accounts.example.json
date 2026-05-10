@@ -1,0 +1,14 @@
+{
+  "_instructions": "Copy this file to data/accounts.json and fill in your credentials. data/accounts.json is gitignored — never commit real passwords.",
+
+  "linkedin": {
+    "email": "you@linkedin-email.com",
+    "password": "YourLinkedInPassword"
+  },
+
+  "portal": {
+    "email": "you@email.com",
+    "password": "YourPortalPassword123!",
+    "_note": "Used when creating accounts on Greenhouse, Lever, Workday, etc."
+  }
+}

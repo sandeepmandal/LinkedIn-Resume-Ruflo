@@ -1,0 +1,37 @@
+{
+  "name": "linkedin-agent",
+  "version": "1.0.0",
+  "description": "AI-powered LinkedIn optimization and job application agent",
+  "type": "module",
+  "main": "dist/mcp/server.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/mcp/server.ts",
+    "dashboard": "tsx src/dashboard/server.ts",
+    "start": "node dist/mcp/server.js",
+    "install:browsers": "playwright install chromium"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.36.3",
+    "@google/generative-ai": "^0.24.1",
+    "@modelcontextprotocol/sdk": "^1.10.2",
+    "better-sqlite3": "^11.9.1",
+    "dotenv": "^17.4.2",
+    "express": "^4.21.2",
+    "mammoth": "^1.9.0",
+    "node-cron": "^3.0.3",
+    "pdf-parse": "^1.1.1",
+    "playwright": "^1.52.0",
+    "puppeteer": "^24.7.2",
+    "zod": "^3.24.4"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/express": "^5.0.1",
+    "@types/node": "^22.15.17",
+    "@types/node-cron": "^3.0.11",
+    "@types/pdf-parse": "^1.1.4",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "_instructions": "Copy this file to data/profile.json and fill in your details. data/profile.json is gitignored.",
+
+  "name": "Your Full Name",
+  "firstName": "First",
+  "lastName": "Last",
+  "email": "you@example.com",
+  "phone": "5550001234",
+  "location": "City, State",
+  "city": "City",
+  "state": "State",
+  "zip": "00000",
+  "country": "United States",
+  "linkedin": "https://linkedin.com/in/yourhandle",
+
+  "workAuthorization": "US Citizen",
+  "requiresSponsorship": false,
+  "requiresGcOrUsc": false,
+
+  "currentTitle": "Your Current Job Title",
+  "currentCompany": "Your Current Company",
+  "yearsOfExperience": 5,
+  "domain": "SAP consulting",
+
+  "skills": [
+    "SAP MM", "SAP S/4HANA", "Supply Chain"
+  ],
+
+  "certifications": [
+    "Your Certification 1",
+    "Your Certification 2"
+  ],
+
+  "companies": [
+    { "name": "Current Company", "role": "Your Title", "period": "Jan 2022 – Present" },
+    { "name": "Previous Company", "role": "Your Title", "period": "Jun 2019 – Jan 2022" }
+  ],
+
+  "education": "B.Tech in Computer Science, XYZ University (2015–2019)",
+
+  "standardAnswers": {
+    "highestDegree": "Bachelor's",
+    "university": "XYZ University",
+    "graduationYear": "2019",
+    "fullTimeComfortable": "Yes"
+  }
+}
